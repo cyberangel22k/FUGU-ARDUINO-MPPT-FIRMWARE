@@ -17,6 +17,9 @@ I have modified the firmware and published here for anyone to use.
 *Note: Ensure you have the latest ESP32 Board Manager installed (Version 3.0.0 or higher recommended).*
 Starting May 9, 2026 update, this firmware now requires LCD and buttons to setup the device for the first time. I may revise this soon and have an option to set everything in the captive portal so it can work again without LCD and buttons.
 
+## AI Disclaimer
+This project was made heavily from AI assistance and actual testing. Use at your own risk.
+
 ## Usage
 Assuming you have already built the FUGU MPPT Solar Charge Controller using AngeloCasi's guide, here are the steps flashing this firmware version:
 1. Make sure you have the latest ESP32 Board Manager installed together with other libraries listed above in your Arduino IDE.
